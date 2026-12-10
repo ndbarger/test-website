@@ -48,14 +48,14 @@ export function Hero() {
               className="object-cover"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-background/80 via-transparent to-transparent" />
+            <figcaption className="absolute bottom-5 left-5 right-5 flex items-center justify-between gap-4 text-[0.7rem] font-medium uppercase tracking-[0.3em]">
+              <span>Powell Premium Detailing</span>
+              <span className="flex items-center gap-2 text-primary">
+                <span className="size-1.5 rounded-full bg-primary" aria-hidden="true" />
+                Mobile Service
+              </span>
+            </figcaption>
           </div>
-          <figcaption className="absolute bottom-5 left-5 right-5 flex items-center justify-between gap-4 text-[0.7rem] font-medium uppercase tracking-[0.3em]">
-            <span>Powell Premium Detailing</span>
-            <span className="flex items-center gap-2 text-primary">
-              <span className="size-1.5 rounded-full bg-primary" aria-hidden="true" />
-              Mobile Service
-            </span>
-          </figcaption>
         </figure>
       </div>
     </section>

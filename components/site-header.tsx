@@ -11,7 +11,7 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-50 border-b border-border bg-background/85 backdrop-blur-md">
       <div className="mx-auto flex h-18 max-w-7xl items-center justify-between gap-6 px-5 md:px-8">
-        <a href="#top" aria-label="Powell Premium Detailing home">
+        <a href="#top" aria-label="Powell Premium Detailing home" className="shrink-0">
           <Logo />
         </a>
         <nav aria-label="Primary" className="hidden lg:block">
